@@ -1,4 +1,4 @@
-# Mansajan Singh — Portfolio
+# Mansajanpreet Singh — Portfolio
 
 Static HTML/CSS website. No dependencies or build command required.
 
